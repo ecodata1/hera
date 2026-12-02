@@ -23,35 +23,35 @@ A list of questions required to run the assessment.
 
 | project_id | sample_id | question | response | label | parameter |
 |:---|:---|:---|:---|:---|:---|
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Site Name | South Cava | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Permit | CAR/L/1072725 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Responsible person | Chris Webb | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Operator (if different from above) | Cooke Aquaculture Scotland | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Maximum licensed biomass (tonnes) | 2500 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Date site stocked | 44421 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Peak biomass during growing cycle (tonnes) | 2344 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Date peak biomass first reached | 44602 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Date when biomass reduced to 75% of peak biomass | 44658 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Date of survey (start date) | 44672 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Date of survey (finish date) | 44673 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Biomass on site at time of survey (tonnes) | 1485 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | If fallow, date fish last on site | NA | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Site centre Easting | 333270 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Site centre Northing | 9333270 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Number of pens | 16 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Number of pens stocked at time of survey | 14 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Pen dimension | 120m | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Pen configuraton | 8 x 2 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Surveyed by | Cooke Aquaculture Scotland | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Comments (any relevant information) | Organic matter results for mps stations are given in “TOC” boxes - NOTE these are %LOI and not TOC figures | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Fauna | Biotikos | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Carbon | Peatfield Scientific | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Particle Size | Peatfield Scientific | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Residues | NA | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Report By | Inga Williamson | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Report Date | 44775 | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Authorised By | Inga Williamson | NA | MPFF Compliance |
-| South Cava 44673 | 1954f87b-5afb-4cff-9caa-239c5bf308e7 | Authorised date | 44775 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Site Name | South Cava | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Permit | CAR/L/1072725 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Responsible person | Chris Webb | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Operator (if different from above) | Cooke Aquaculture Scotland | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Maximum licensed biomass (tonnes) | 2500 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Date site stocked | 44421 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Peak biomass during growing cycle (tonnes) | 2344 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Date peak biomass first reached | 44602 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Date when biomass reduced to 75% of peak biomass | 44658 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Date of survey (start date) | 44672 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Date of survey (finish date) | 44673 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Biomass on site at time of survey (tonnes) | 1485 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | If fallow, date fish last on site | NA | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Site centre Easting | 333270 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Site centre Northing | 9333270 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Number of pens | 16 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Number of pens stocked at time of survey | 14 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Pen dimension | 120m | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Pen configuraton | 8 x 2 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Surveyed by | Cooke Aquaculture Scotland | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Comments (any relevant information) | Organic matter results for mps stations are given in “TOC” boxes - NOTE these are %LOI and not TOC figures | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Fauna | Biotikos | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Carbon | Peatfield Scientific | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Particle Size | Peatfield Scientific | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Residues | NA | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Report By | Inga Williamson | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Report Date | 44775 | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Authorised By | Inga Williamson | NA | MPFF Compliance |
+| South Cava 44673 | 45b14082-73b1-4dae-861f-7f6025fffd7e | Authorised date | 44775 | NA | MPFF Compliance |
 | South Cava 44673 | PE-1 | Description (unprotected cell - can be edited) | SW0 | NA | MPFF Compliance |
 | South Cava 44673 | PE-1 | Easting | 333031 | NA | MPFF Compliance |
 | South Cava 44673 | PE-1 | Northing | 998594 | NA | MPFF Compliance |
@@ -142,7 +142,7 @@ The outcome of your assessment.
 | breachLatitude | 58.8689162903509 |
 | area_95_confidence | 148533.907556857 |
 | package_version | 2.1.2 |
-| package_date | 2026-11-23 |
+| package_date | 2026-12-02 |
 | IQI | 0.349185661413703 |
 | Easting | 333031 |
 | Northing | 998594 |
